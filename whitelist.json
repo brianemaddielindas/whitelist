@@ -1,0 +1,12 @@
+{
+ "whitelist":{
+  "normal":{
+   "users":[---],
+   "hwids":[]
+  },
+  "premium":{
+   "users":[5070910103],
+   "hwids":[]
+  }
+ }
+}
